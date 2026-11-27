@@ -1,4 +1,4 @@
-```javascript
+
 import express from "express";
 import multer from "multer";
 import cors from "cors";
@@ -287,4 +287,3 @@ const PORT = process.env.PORT || 3001;
 app.listen(PORT, "0.0.0.0", () => {
   console.log("Paper Translator running on port " + PORT);
 });
-```
